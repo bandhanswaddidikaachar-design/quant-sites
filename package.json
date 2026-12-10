@@ -1,0 +1,16 @@
+{
+  "name": "quant-sites",
+  "version": "0.1.0",
+  "private": true,
+  "description": "QuantSites — Multi-Tenant Headless CMS, Visual Block-Tree Site Builder, Immutable Publisher & Consent-Gated MCP Engine (ADR-011, ADR-031)",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node services/sites-engine/src/index.mjs",
+    "test": "node --test services/sites-engine/tests/sites-engine.test.mjs",
+    "test:sites-engine": "node --test services/sites-engine/tests/sites-engine.test.mjs"
+  }
+}

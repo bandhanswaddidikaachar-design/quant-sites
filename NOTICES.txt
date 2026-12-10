@@ -1,0 +1,54 @@
+QuantSites (quantrinitylab/quant-sites) — Third-Party Notices
+=============================================================
+
+Copyright (c) 2026 Quantrinity Labs
+
+This product is licensed under the MIT License (see LICENSE).
+It is built as a standalone repository, strictly outside quant-platform
+(ADR-031), and owns its headless CMS engine, visual block-tree site builder
+schemas, immutable versioned publisher, custom domain DNS/TLS provisioning
+state machine, and isolated database schema.
+
+Permissive OSS Upstreams
+------------------------
+1. Payload CMS (payloadcms/payload)
+   - License: MIT
+   - Pattern: pinned-lib (CMS core, collections/globals, drafts/versions)
+   - Repository: https://github.com/payloadcms/payload
+   - Exclusions: Zero Payload Cloud or proprietary plugins; zero upstream
+     trademarks or branding in shipped user-facing UI.
+
+2. Craft Anything (storytold/craft-anything)
+   - License: Apache-2.0
+   - Pattern: soft-fork (visual canvas primitives, layout & inspector model)
+   - Repository: https://github.com/storytold/craft-anything
+   - Apache-2.0 Attribution: Portions of the visual builder layout and
+     responsive block-tree architecture follow Apache-2.0 licensed design
+     primitives from storytold/craft-anything.
+   - Exclusions: Zero proprietary or fair-source companion services, zero
+     upstream trademarks or brand assets.
+
+Runtime Dependencies (Zero External npm Packages — ADR-011)
+-----------------------------------------------------------
+The services/sites-engine service has ZERO runtime npm dependencies and runs
+strictly on Node.js 24 built-in modules:
+  - node:http (HTTP & MCP server)                Node.js — MIT
+  - node:crypto (HMAC-SHA256 tokens, SHA-256)    Node.js — MIT
+  - node:sqlite (WAL persistent CMS store)       Node.js — MIT
+  - node:dns/promises (DNS TXT verification)     Node.js — MIT
+  - node:fs, node:path, node:url                 Node.js — MIT
+Node.js is Copyright Node.js contributors, licensed under the MIT License:
+https://github.com/nodejs/node/blob/main/LICENSE
+
+Consumed Spine Contracts (No Platform App Code Vendored)
+--------------------------------------------------------
+  - @quant/id-client   OIDC Authorization Code + PKCE & step-up (QuantID)
+  - @quant/ui          Design system tokens and components
+  - @quant/mcp-kit     Delegated OAuth 2.1 + Consent Sheet MCP contract
+  - @quant/events      NATS JetStream event envelopes (quant.sites.*)
+
+License Posture
+---------------
+- 100% permissive OSS stack (MIT / Apache-2.0 / BSD-3-Clause / PostgreSQL).
+- Zero AGPL / GPL / SSPL / RSAL / BSL / Fair-Source / EE code is linked,
+  vendored, containerized, or shipped in this repository.

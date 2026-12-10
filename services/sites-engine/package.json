@@ -1,0 +1,16 @@
+{
+  "name": "@quant-sites/sites-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency Node 24 ESM Headless CMS, Block-Tree Site Builder, Immutable Versioned Publisher, Custom Domain DNS/TLS Engine & Consent-Gated MCP Server (ADR-011, ADR-031)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "main": "src/server.mjs",
+  "scripts": {
+    "start": "node src/index.mjs",
+    "test": "node --test tests/sites-engine.test.mjs"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "name": "quant-sites",
+  "wave": "W3",
+  "role": "QuantSites — Multi-Tenant Headless CMS, Visual Block-Tree Site Builder, Immutable Versioned Publisher, Custom Domain DNS/TLS Provisioning, and Consent-Gated Quanti AI MCP Server (ADR-011, ADR-023, ADR-025, ADR-031)",
+  "domains": [
+    "sites.quantrinity.in"
+  ],
+  "ports": {
+    "sites-engine": 4330
+  },
+  "databases": [
+    "quant_sites"
+  ],
+  "natsPrefix": "quant.sites",
+  "mcpEndpoint": "/mcp",
+  "upstreams": [
+    {
+      "repo": "payloadcms/payload",
+      "license": "MIT",
+      "pattern": "pinned-lib"
+    },
+    {
+      "repo": "storytold/craft-anything",
+      "license": "Apache-2.0",
+      "pattern": "soft-fork"
+    }
+  ]
+}
