@@ -1,10 +1,10 @@
 /**
- * CLI entrypoint for QuantSites Engine (default http://127.0.0.1:4330).
+ * CLI entrypoint for QuantSites Engine (default http://127.0.0.1:4334).
  */
 
 import { createSitesEngineServer } from "./server.mjs";
 
-const port = Number.parseInt(process.env.QUANT_SITES_PORT ?? "4330", 10);
+const port = Number.parseInt(process.env.QUANT_SITES_PORT ?? "4334", 10);
 const host = process.env.QUANT_SITES_BIND ?? "127.0.0.1";
 
 const { server, close } = createSitesEngineServer();

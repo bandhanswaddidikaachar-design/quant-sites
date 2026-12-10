@@ -38,7 +38,7 @@ Built strictly outside `quant-platform` per **ADR-031**, licensed under **MIT**,
 # Run test suite (node --test)
 npm test
 
-# Start sites-engine server (default http://127.0.0.1:4330)
+# Start sites-engine server (default http://127.0.0.1:4334)
 npm start
 ```
 
@@ -68,7 +68,7 @@ npm start
 
 | Variable | Default | Purpose |
 |---|---|---|
-| `QUANT_SITES_PORT` | `4330` | HTTP server port |
+| `QUANT_SITES_PORT` | `4334` | HTTP server port |
 | `QUANT_SITES_BIND` | `127.0.0.1` | Bind address |
 | `QUANT_SITES_DB_PATH` | `./data/quant-sites-engine.sqlite` | SQLite WAL database path |
 | `QUANT_SITES_TOKEN_SECRET` | Ephemeral dev CSPRNG secret | HMAC-SHA256 signing key for delegated QuantID tokens |
